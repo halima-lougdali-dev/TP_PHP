@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS gestion_etudiants CHARACTER SET utf8mb4;
+USE gestion_etudiants;
+CREATE TABLE IF NOT EXISTS etudiants (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nom VARCHAR(100) NOT NULL,
+    prenom VARCHAR(100) NOT NULL,
+    age INT NOT NULL,
+    mail VARCHAR(150) NOT NULL,
+    filiere VARCHAR(20) NOT NULL
+);
